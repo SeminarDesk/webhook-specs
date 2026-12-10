@@ -20,7 +20,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/EventCreateRequest'
           responses:
-            200:
+            '200':
               description: OK
     'event.update':
       'ExampleCallbackUrl':
@@ -32,7 +32,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/EventUpdateRequest'
           responses:
-            200:
+            '200':
               description: OK
     'event.delete':
       'ExampleCallbackUrl':
@@ -44,7 +44,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/EventDeleteRequest'
           responses:
-            200:
+            '200':
               description: OK
     'eventDate.create':
       'ExampleCallbackUrl':
@@ -56,7 +56,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/EventDateCreateRequest'
           responses:
-            200:
+            '200':
               description: OK
     'eventDate.update':
       'ExampleCallbackUrl':
@@ -68,7 +68,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/EventDateUpdateRequest'
           responses:
-            200:
+            '200':
               description: OK
     'eventDate.delete':
       'ExampleCallbackUrl':
@@ -80,7 +80,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/EventDateDeleteRequest'
           responses:
-            200:
+            '200':
               description: OK
     'facilitator.create':
       'ExampleCallbackUrl':
@@ -92,7 +92,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/FacilitatorCreateRequest'
           responses:
-            200:
+            '200':
               description: OK
     'facilitator.update':
       'ExampleCallbackUrl':
@@ -104,7 +104,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/FacilitatorUpdateRequest'
           responses:
-            200:
+            '200':
               description: OK
     'facilitator.delete':
       'ExampleCallbackUrl':
@@ -116,7 +116,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/FacilitatorDeleteRequest'
           responses:
-            200:
+            '200':
               description: OK
     'labelGroup.create':
       'ExampleCallbackUrl':
@@ -128,7 +128,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/LabelGroupCreateRequest'
           responses:
-            200:
+            '200':
               description: OK
     'labelGroup.update':
       'ExampleCallbackUrl':
@@ -140,7 +140,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/LabelGroupUpdateRequest'
           responses:
-            200:
+            '200':
               description: OK
     'labelGroup.delete':
       'ExampleCallbackUrl':
@@ -152,7 +152,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/LabelGroupDeleteRequest'
           responses:
-            200:
+            '200':
               description: OK
     'profile.create':
       'ExampleCallbackUrl':
@@ -164,7 +164,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/ProfileCreateRequest'
           responses:
-            200:
+            '200':
               description: OK
     'profile.update':
       'ExampleCallbackUrl':
@@ -176,7 +176,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/ProfileUpdateRequest'
           responses:
-            200:
+            '200':
               description: OK
     'profile.delete':
       'ExampleCallbackUrl':
@@ -188,7 +188,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/ProfileDeleteRequest'
           responses:
-            200:
+            '200':
               description: OK
     'profile.merge':
       'ExampleCallbackUrl':
@@ -200,7 +200,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/ProfileMergeRequest'
           responses:
-            200:
+            '200':
               description: OK
     'booking.create':
       'ExampleCallbackUrl':
@@ -212,7 +212,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/BookingCreateRequest'
           responses:
-            200:
+            '200':
               description: OK
     'booking.update':
       'ExampleCallbackUrl':
@@ -224,7 +224,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/BookingUpdateRequest'
           responses:
-            200:
+            '200':
               description: OK
     'booking.changestatus':
       'ExampleCallbackUrl':
@@ -236,7 +236,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/BookingStatusChangeRequest'
           responses:
-            200:
+            '200':
               description: OK
     'booking.delete':
       'ExampleCallbackUrl':
@@ -248,7 +248,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/BookingDeleteRequest'
           responses:
-            200:
+            '200':
               description: OK
     'invoice.post':
       'ExampleCallbackUrl':
@@ -260,7 +260,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/InvoicePostRequest'
           responses:
-            200:
+            '200':
               description: OK
     'invoice.cancel':
       'ExampleCallbackUrl':
@@ -272,7 +272,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/InvoiceCancelRequest'
           responses:
-            200:
+            '200':
               description: OK
     'payment.create':
       'ExampleCallbackUrl':
@@ -284,7 +284,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/PaymentCreateRequest'
           responses:
-            200:
+            '200':
               description: OK
     'payment.delete':
       'ExampleCallbackUrl':
@@ -296,7 +296,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/PaymentDeleteRequest'
           responses:
-            200:
+            '200':
               description: OK
     'certificate.create':
       'ExampleCallbackUrl':
@@ -308,7 +308,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/CertificateCreateRequest'
           responses:
-            200:
+            '200':
               description: OK
     'certificate.update':
       'ExampleCallbackUrl':
@@ -320,7 +320,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/CertificateUpdateRequest'
           responses:
-            200:
+            '200':
               description: OK
     'certificate.finalize':
       'ExampleCallbackUrl':
@@ -332,7 +332,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/CertificateFinalizeRequest'
           responses:
-            200:
+            '200':
               description: OK
     'certificate.void':
       'ExampleCallbackUrl':
@@ -344,7 +344,7 @@ components:
                 schema:
                   $ref: '#/components/schemas/CertificateVoidRequest'
           responses:
-            200:
+            '200':
               description: OK
 
   schemas:
