@@ -1,0 +1,10 @@
+{
+  "name": "webhook-specs",
+  "version": "1.0.0",
+  "description": "SeminarDesk Webhooks OpenAPI Specification",
+  "private": true,
+  "scripts": {
+    "validate": "npx @apidevtools/swagger-cli validate webhooks.yaml",
+    "lint": "mise exec -- spectral lint webhooks.yaml --display-only-failures"
+  }
+}
