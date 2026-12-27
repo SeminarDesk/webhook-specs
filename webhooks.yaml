@@ -1596,6 +1596,11 @@ components:
                 code:
                   description: Unique code of the payment method
                   type: string
+            deletionDate:
+              description: Date on which the payment was deleted, `null` for a valid payment
+              type: string
+              format: date
+              nullable: true
 
     NumericIdPayload:
       description: Sent instead of the full payload when the webhook is not set to send extended payloads.
